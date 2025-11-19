@@ -1,0 +1,73 @@
+.nav-link:hover {
+    color: black;
+}
+.log {
+    border: none;
+    background-color: #f8f9fa;
+}
+.get {
+    border: none;
+    color: white;
+    background-color: #0898a0;
+}
+.read {
+    border: 1px solid #60c8ce;
+    background-color: #edffff;
+    color: #60c8ce;
+}
+.big {
+    margin-top: 15vh;
+}
+.dollar {
+    font-size: 10vh;
+    line-height: 13vh;
+    margin-top: 3vh;
+    font-weight: 500;
+}
+
+.start {
+    border: none;
+    background-color: #0898a0;
+    color: white;
+}
+.app {
+    border: none;
+    background-color: #f8f9fa;
+    color: rgb(0, 0, 0);
+}
+.apple {
+    border-right: 1px solid black;
+}
+.bar {
+    margin-top: 120px;
+}
+.meet {
+    font-size: 50px;
+    font-weight: 500;
+    /* margin-left: 10vh; */
+    margin-top: 15vh;
+}
+.container-fluid {
+    
+}
+.meet span {
+    color: #0898a0;
+}
+.vid {
+    margin-top: 4vh;
+    gap: 20px;
+}
+.help {
+    border: none;
+    background-color: #008B8A;
+    padding: 3vh;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 30px 10px 30px 30px;
+}
+.navbar-toggler {
+    border: none;
+}
+
+
